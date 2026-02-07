@@ -1,0 +1,1 @@
+INIT Crea una lista de tareas para facilitar los pendientes que tengo que hacer escribela con ejemplos del 1 al 5 que funcionen como los pendientes a hacer
